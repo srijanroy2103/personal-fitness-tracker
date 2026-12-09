@@ -1,0 +1,143 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-canvas: #F8FAFC;
+  --bg-surface: #FFFFFF;
+  --bg-elevated: #F1F5F9;
+  --bg-subtle: #E2E8F0;
+  --border-subtle: #E2E8F0;
+  --border-strong: #CBD5E1;
+
+  --text-primary: #0F172A;
+  --text-secondary: #334155;
+  --text-muted: #475569;
+
+  --accent-primary: #0F766E;
+  --accent-primary-hover: #0D5D57;
+  --accent-primary-fg: #FFFFFF;
+  --accent-soft-bg: #CCFBF1;
+  --accent-soft-fg: #115E59;
+
+  --status-yes-bg: #DCFCE7;
+  --status-yes-fg: #166534;
+  --status-yes-border: #86EFAC;
+
+  --status-partial-bg: #FEF3C7;
+  --status-partial-fg: #92400E;
+  --status-partial-border: #FCD34D;
+
+  --status-no-bg: #FEE2E2;
+  --status-no-fg: #991B1B;
+  --status-no-border: #FCA5A5;
+
+  --status-rest-bg: #E2E8F0;
+  --status-rest-fg: #334155;
+
+  --phase-1-bg: #E0F2FE;
+  --phase-1-fg: #075985;
+  --phase-2-bg: #EDE9FE;
+  --phase-2-fg: #5B21B6;
+  --phase-3-bg: #FFEDD5;
+  --phase-3-fg: #9A3412;
+  --phase-4-bg: #FCE7F3;
+  --phase-4-fg: #9D174D;
+
+  --chart-grid: #E2E8F0;
+  --chart-axis: #475569;
+  --chart-tooltip-bg: #FFFFFF;
+  --chart-tooltip-border: #CBD5E1;
+  --chart-series-1: #0D9488;
+  --chart-series-2: #2563EB;
+  --chart-series-3: #D97706;
+  --chart-series-4: #9333EA;
+  --chart-band: rgba(13, 148, 136, 0.12);
+}
+
+.dark {
+  --bg-canvas: #090D16;
+  --bg-surface: #111827;
+  --bg-elevated: #1A2333;
+  --bg-subtle: #243044;
+  --border-subtle: #1F2A3D;
+  --border-strong: #334155;
+
+  --text-primary: #F8FAFC;
+  --text-secondary: #CBD5E1;
+  --text-muted: #94A3B8;
+
+  --accent-primary: #2DD4BF;
+  --accent-primary-hover: #5EEAD4;
+  --accent-primary-fg: #042F2E;
+  --accent-soft-bg: #134E4A;
+  --accent-soft-fg: #99F6E4;
+
+  --status-yes-bg: #064E3B;
+  --status-yes-fg: #6EE7B7;
+  --status-yes-border: #059669;
+
+  --status-partial-bg: #451A03;
+  --status-partial-fg: #FCD34D;
+  --status-partial-border: #D97706;
+
+  --status-no-bg: #450A0A;
+  --status-no-fg: #FCA5A5;
+  --status-no-border: #DC2626;
+
+  --status-rest-bg: #1E293B;
+  --status-rest-fg: #CBD5E1;
+
+  --phase-1-bg: #0C4A6E;
+  --phase-1-fg: #7DD3FC;
+  --phase-2-bg: #4C1D95;
+  --phase-2-fg: #C4B5FD;
+  --phase-3-bg: #7C2D12;
+  --phase-3-fg: #FDBA74;
+  --phase-4-bg: #831843;
+  --phase-4-fg: #F9A8D4;
+
+  --chart-grid: #1E293B;
+  --chart-axis: #94A3B8;
+  --chart-tooltip-bg: #111827;
+  --chart-tooltip-border: #334155;
+  --chart-series-1: #2DD4BF;
+  --chart-series-2: #60A5FA;
+  --chart-series-3: #FBBF24;
+  --chart-series-4: #C084FC;
+  --chart-band: rgba(45, 212, 191, 0.14);
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 9999px;
+}

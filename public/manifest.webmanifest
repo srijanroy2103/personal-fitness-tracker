@@ -1,0 +1,19 @@
+{
+  "name": "90-Day Strength & 10K Tracker",
+  "short_name": "90D 10K",
+  "description": "Offline-first 90-Day Home Strength & 10K Running Tracker",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#090D16",
+  "theme_color": "#0F766E",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
